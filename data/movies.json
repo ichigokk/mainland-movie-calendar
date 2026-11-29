@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T08:54:18.183268+00:00",
+  "generated_at": "2026-11-29T08:45:21.959587+00:00",
   "movies": [
     {
       "countries": [
@@ -3246,6 +3246,15 @@
               "to": "七犬特攻·沙漠惊天 7"
             }
           }
+        },
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
         }
       ],
       "last_seen_at": "2026-11-21",
@@ -3253,9 +3262,9 @@
       "release_date": "2026-11-28",
       "source_id": "37247440",
       "source_url": "https://movie.douban.com/subject/37247440/",
-      "status": "active",
+      "status": "released",
       "title": "七犬特攻·沙漠惊天 7",
-      "updated_at": "2026-11-21T08:15:57.864367+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
@@ -3266,15 +3275,25 @@
         "剧情",
         "奇幻"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-22",
       "missing_runs": 1,
       "release_date": "2026-11-28",
       "source_id": "36146246",
       "source_url": "https://movie.douban.com/subject/36146246/",
-      "status": "active",
+      "status": "released",
       "title": "世界日出时",
-      "updated_at": "2026-11-22T07:58:52.133431+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
@@ -3286,15 +3305,25 @@
         "喜剧",
         "历史"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-23",
       "missing_runs": 1,
       "release_date": "2026-11-28",
       "source_id": "36754344",
       "source_url": "https://movie.douban.com/subject/36754344/",
-      "status": "active",
+      "status": "released",
       "title": "乌龙镇",
-      "updated_at": "2026-11-23T09:02:57.787311+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
@@ -3304,15 +3333,25 @@
       "genres": [
         "纪录片"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-22",
       "missing_runs": 1,
       "release_date": "2026-11-28",
       "source_id": "36941224",
       "source_url": "https://movie.douban.com/subject/36941224/",
-      "status": "active",
+      "status": "released",
       "title": "凤凰山下·词",
-      "updated_at": "2026-11-22T07:58:52.133431+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
@@ -3346,6 +3385,15 @@
               ]
             }
           }
+        },
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
         }
       ],
       "last_seen_at": "2026-11-22",
@@ -3353,9 +3401,9 @@
       "release_date": "2026-11-28",
       "source_id": "37028707",
       "source_url": "https://movie.douban.com/subject/37028707/",
-      "status": "active",
+      "status": "released",
       "title": "指尖谋杀",
-      "updated_at": "2026-11-22T07:58:52.133431+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
@@ -3367,15 +3415,25 @@
         "剧情",
         "爱情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-11-29T08:45:21.959587+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-10-23",
       "missing_runs": 1,
       "release_date": "2026-11-28",
       "source_id": "36313679",
       "source_url": "https://movie.douban.com/subject/36313679/",
-      "status": "active",
+      "status": "released",
       "title": "时间里的爱人",
-      "updated_at": "2026-10-23T06:02:13.874425+00:00"
+      "updated_at": "2026-11-29T08:45:21.959587+00:00"
     },
     {
       "countries": [
