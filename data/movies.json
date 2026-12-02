@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:23:13.055616+00:00",
+  "generated_at": "2026-12-02T22:42:39.207062+00:00",
   "movies": [
     {
       "countries": [
@@ -3443,15 +3443,25 @@
       "genres": [
         "戏曲"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-02T22:42:39.207062+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-12",
       "missing_runs": 1,
       "release_date": "2026-12-01",
       "source_id": "37505711",
       "source_url": "https://movie.douban.com/subject/37505711/",
-      "status": "active",
+      "status": "released",
       "title": "顾炎武",
-      "updated_at": "2026-11-12T08:18:40.736251+00:00"
+      "updated_at": "2026-12-02T22:42:39.207062+00:00"
     },
     {
       "countries": [
