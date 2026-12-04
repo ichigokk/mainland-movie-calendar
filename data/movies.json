@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:42:39.207062+00:00",
+  "generated_at": "2026-12-04T01:59:08.968792+00:00",
   "movies": [
     {
       "countries": [
@@ -3475,7 +3475,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-28",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "33384223",
       "source_url": "https://movie.douban.com/subject/33384223/",
@@ -3494,7 +3494,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-26",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "36778103",
       "source_url": "https://movie.douban.com/subject/36778103/",
@@ -3515,7 +3515,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-16",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "35575567",
       "source_url": "https://movie.douban.com/subject/35575567/",
@@ -3535,7 +3535,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-27",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "36963105",
       "source_url": "https://movie.douban.com/subject/36963105/",
@@ -3573,7 +3573,7 @@
         }
       ],
       "last_seen_at": "2026-11-25",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "36886420",
       "source_url": "https://movie.douban.com/subject/36886420/",
@@ -3785,6 +3785,26 @@
       "countries": [
         "中国大陆"
       ],
+      "first_seen_at": "2026-12-04",
+      "genres": [
+        "悬疑",
+        "惊悚",
+        "恐怖"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-04",
+      "missing_runs": 0,
+      "release_date": "2026-12-18",
+      "source_id": "37930778",
+      "source_url": "https://movie.douban.com/subject/37930778/",
+      "status": "active",
+      "title": "倒“忌”时",
+      "updated_at": "2026-12-04T01:59:08.968792+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
       "first_seen_at": "2026-11-17",
       "genres": [
         "剧情"
@@ -3798,6 +3818,26 @@
       "status": "active",
       "title": "师生",
       "updated_at": "2026-11-17T09:12:05.542174+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆",
+        "中国台湾"
+      ],
+      "first_seen_at": "2026-12-04",
+      "genres": [
+        "纪录片",
+        "音乐"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-04",
+      "missing_runs": 0,
+      "release_date": "2026-12-31",
+      "source_id": "39065432",
+      "source_url": "https://movie.douban.com/subject/39065432/",
+      "status": "active",
+      "title": "五月天5525大电影：昨日重现",
+      "updated_at": "2026-12-04T01:59:08.968792+00:00"
     },
     {
       "countries": [
@@ -3895,6 +3935,27 @@
       "status": "active",
       "title": "花谢花又开",
       "updated_at": "2026-11-26T09:30:54.536905+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆",
+        "中国香港"
+      ],
+      "first_seen_at": "2026-12-04",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "家庭"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-04",
+      "missing_runs": 0,
+      "release_date": "2026-12-31",
+      "source_id": "37469798",
+      "source_url": "https://movie.douban.com/subject/37469798/",
+      "status": "active",
+      "title": "骗我一辈子",
+      "updated_at": "2026-12-04T01:59:08.968792+00:00"
     },
     {
       "countries": [
