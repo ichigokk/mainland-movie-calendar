@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:59:08.968792+00:00",
+  "generated_at": "2026-12-05T09:01:41.963535+00:00",
   "movies": [
     {
       "countries": [
@@ -3473,15 +3473,25 @@
         "喜剧",
         "爱情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-05T09:01:41.963535+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-28",
       "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "33384223",
       "source_url": "https://movie.douban.com/subject/33384223/",
-      "status": "active",
+      "status": "released",
       "title": "余生有你",
-      "updated_at": "2026-11-28T08:54:18.183268+00:00"
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3492,15 +3502,25 @@
         "剧情",
         "历史"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-05T09:01:41.963535+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-26",
       "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "36778103",
       "source_url": "https://movie.douban.com/subject/36778103/",
-      "status": "active",
+      "status": "released",
       "title": "悲惨世界",
-      "updated_at": "2026-11-26T09:30:54.536905+00:00"
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3513,15 +3533,25 @@
         "动作",
         "科幻"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-05T09:01:41.963535+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-16",
       "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "35575567",
       "source_url": "https://movie.douban.com/subject/35575567/",
-      "status": "active",
+      "status": "released",
       "title": "沙丘2",
-      "updated_at": "2026-11-16T07:58:14.606356+00:00"
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3533,15 +3563,25 @@
         "犯罪",
         "惊悚"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-05T09:01:41.963535+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-27",
       "missing_runs": 1,
       "release_date": "2026-12-04",
       "source_id": "36963105",
       "source_url": "https://movie.douban.com/subject/36963105/",
-      "status": "active",
+      "status": "released",
       "title": "目击者约瑟芬",
-      "updated_at": "2026-11-27T09:40:33.883553+00:00"
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3570,6 +3610,15 @@
               ]
             }
           }
+        },
+        {
+          "at": "2026-12-05T09:01:41.963535+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
         }
       ],
       "last_seen_at": "2026-11-25",
@@ -3577,9 +3626,9 @@
       "release_date": "2026-12-04",
       "source_id": "36886420",
       "source_url": "https://movie.douban.com/subject/36886420/",
-      "status": "active",
+      "status": "released",
       "title": "蛛楼",
-      "updated_at": "2026-11-25T09:50:51.688680+00:00"
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3592,7 +3641,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-13",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36494168",
       "source_url": "https://movie.douban.com/subject/36494168/",
@@ -3612,7 +3661,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-25",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36208896",
       "source_url": "https://movie.douban.com/subject/36208896/",
@@ -3633,7 +3682,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-26",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36618556",
       "source_url": "https://movie.douban.com/subject/36618556/",
@@ -3653,7 +3702,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-23",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "35496649",
       "source_url": "https://movie.douban.com/subject/35496649/",
@@ -3673,13 +3722,33 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-25",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "35115882",
       "source_url": "https://movie.douban.com/subject/35115882/",
       "status": "active",
       "title": "请不走的门神",
       "updated_at": "2026-11-25T09:50:51.688680+00:00"
+    },
+    {
+      "countries": [
+        "法国"
+      ],
+      "first_seen_at": "2026-12-05",
+      "genres": [
+        "剧情",
+        "传记",
+        "历史"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-05",
+      "missing_runs": 0,
+      "release_date": "2026-12-11",
+      "source_id": "35524329",
+      "source_url": "https://movie.douban.com/subject/35524329/",
+      "status": "active",
+      "title": "戴高乐之战：淬炼时代",
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     },
     {
       "countries": [
@@ -3959,6 +4028,26 @@
     },
     {
       "countries": [
+        "美国"
+      ],
+      "first_seen_at": "2026-12-05",
+      "genres": [
+        "喜剧",
+        "动作",
+        "奇幻"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-05",
+      "missing_runs": 0,
+      "release_date": "2027-01-09",
+      "source_id": "34927979",
+      "source_url": "https://movie.douban.com/subject/34927979/",
+      "status": "active",
+      "title": "勇敢者游戏3：失控世界",
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
+    },
+    {
+      "countries": [
         "中国大陆"
       ],
       "first_seen_at": "2026-11-30",
@@ -4015,6 +4104,25 @@
       "status": "active",
       "title": "河的女儿",
       "updated_at": "2026-10-13T07:41:51.883187+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-05",
+      "genres": [
+        "剧情",
+        "犯罪"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-05",
+      "missing_runs": 0,
+      "release_date": "2027-04-17",
+      "source_id": "36829082",
+      "source_url": "https://movie.douban.com/subject/36829082/",
+      "status": "active",
+      "title": "不可逾越",
+      "updated_at": "2026-12-05T09:01:41.963535+00:00"
     }
   ],
   "schema_version": 1,
