@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:01:41.963535+00:00",
+  "generated_at": "2026-12-06T08:51:15.843652+00:00",
   "movies": [
     {
       "countries": [
@@ -3639,15 +3639,25 @@
         "剧情",
         "爱情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-06T08:51:15.843652+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-13",
       "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36494168",
       "source_url": "https://movie.douban.com/subject/36494168/",
-      "status": "active",
+      "status": "released",
       "title": "喜欢了你一整个青春 夜校女生",
-      "updated_at": "2026-11-13T07:56:23.188108+00:00"
+      "updated_at": "2026-12-06T08:51:15.843652+00:00"
     },
     {
       "countries": [
@@ -3659,15 +3669,25 @@
         "动作",
         "犯罪"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-06T08:51:15.843652+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-25",
       "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36208896",
       "source_url": "https://movie.douban.com/subject/36208896/",
-      "status": "active",
+      "status": "released",
       "title": "火拼",
-      "updated_at": "2026-11-25T09:50:51.688680+00:00"
+      "updated_at": "2026-12-06T08:51:15.843652+00:00"
     },
     {
       "countries": [
@@ -3680,15 +3700,25 @@
         "爱情",
         "奇幻"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-06T08:51:15.843652+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-26",
       "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "36618556",
       "source_url": "https://movie.douban.com/subject/36618556/",
-      "status": "active",
+      "status": "released",
       "title": "编个丈夫",
-      "updated_at": "2026-11-26T09:30:54.536905+00:00"
+      "updated_at": "2026-12-06T08:51:15.843652+00:00"
     },
     {
       "countries": [
@@ -3700,15 +3730,25 @@
         "奇幻",
         "冒险"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-06T08:51:15.843652+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-23",
       "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "35496649",
       "source_url": "https://movie.douban.com/subject/35496649/",
-      "status": "active",
+      "status": "released",
       "title": "西游记之真假美猴王",
-      "updated_at": "2026-11-23T09:02:57.787311+00:00"
+      "updated_at": "2026-12-06T08:51:15.843652+00:00"
     },
     {
       "countries": [
@@ -3720,15 +3760,25 @@
         "剧情",
         "家庭"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-06T08:51:15.843652+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-25",
       "missing_runs": 1,
       "release_date": "2026-12-05",
       "source_id": "35115882",
       "source_url": "https://movie.douban.com/subject/35115882/",
-      "status": "active",
+      "status": "released",
       "title": "请不走的门神",
-      "updated_at": "2026-11-25T09:50:51.688680+00:00"
+      "updated_at": "2026-12-06T08:51:15.843652+00:00"
     },
     {
       "countries": [
