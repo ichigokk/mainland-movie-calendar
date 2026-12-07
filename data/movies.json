@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:51:15.843652+00:00",
+  "generated_at": "2026-12-07T09:49:17.928445+00:00",
   "movies": [
     {
       "countries": [
@@ -3882,6 +3882,25 @@
     },
     {
       "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-07",
+      "genres": [
+        "纪录片",
+        "音乐"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-07",
+      "missing_runs": 0,
+      "release_date": "2026-12-12",
+      "source_id": "39049133",
+      "source_url": "https://movie.douban.com/subject/39049133/",
+      "status": "active",
+      "title": "王俊凯“当·潮汐漫溢”演唱会",
+      "updated_at": "2026-12-07T09:49:17.928445+00:00"
+    },
+    {
+      "countries": [
         "美国"
       ],
       "first_seen_at": "2026-10-12",
@@ -4135,6 +4154,26 @@
       "status": "active",
       "title": "流浪地球3(上)",
       "updated_at": "2026-07-28T12:40:34.898177+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-07",
+      "genres": [
+        "喜剧",
+        "科幻",
+        "动画"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-07",
+      "missing_runs": 0,
+      "release_date": "2027-02-06",
+      "source_id": "38923466",
+      "source_url": "https://movie.douban.com/subject/38923466/",
+      "status": "active",
+      "title": "熊出没·我们",
+      "updated_at": "2026-12-07T09:49:17.928445+00:00"
     },
     {
       "countries": [
