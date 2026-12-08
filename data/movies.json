@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:49:17.928445+00:00",
+  "generated_at": "2026-12-08T11:51:37.965882+00:00",
   "movies": [
     {
       "countries": [
@@ -3862,6 +3862,25 @@
     },
     {
       "countries": [
+        "西班牙",
+        "意大利"
+      ],
+      "first_seen_at": "2026-12-08",
+      "genres": [
+        "动画"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-08",
+      "missing_runs": 0,
+      "release_date": "2026-12-12",
+      "source_id": "36575404",
+      "source_url": "https://movie.douban.com/subject/36575404/",
+      "status": "active",
+      "title": "沧海琴声",
+      "updated_at": "2026-12-08T11:51:37.965882+00:00"
+    },
+    {
+      "countries": [
         "中国大陆"
       ],
       "first_seen_at": "2026-11-25",
@@ -4076,6 +4095,25 @@
     },
     {
       "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-08",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-08",
+      "missing_runs": 0,
+      "release_date": "2026-12-31",
+      "source_id": "37234528",
+      "source_url": "https://movie.douban.com/subject/37234528/",
+      "status": "active",
+      "title": "见春天",
+      "updated_at": "2026-12-08T11:51:37.965882+00:00"
+    },
+    {
+      "countries": [
         "中国大陆",
         "中国香港"
       ],
@@ -4114,6 +4152,47 @@
       "status": "active",
       "title": "勇敢者游戏3：失控世界",
       "updated_at": "2026-12-05T09:01:41.963535+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-08",
+      "genres": [
+        "剧情",
+        "动作",
+        "武侠"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-08",
+      "missing_runs": 0,
+      "release_date": "2027-01-15",
+      "source_id": "37291768",
+      "source_url": "https://movie.douban.com/subject/37291768/",
+      "status": "active",
+      "title": "少年歌行",
+      "updated_at": "2026-12-08T11:51:37.965882+00:00"
+    },
+    {
+      "countries": [
+        "美国",
+        "中国香港"
+      ],
+      "first_seen_at": "2026-12-08",
+      "genres": [
+        "剧情",
+        "儿童",
+        "家庭"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-08",
+      "missing_runs": 0,
+      "release_date": "2027-01-16",
+      "source_id": "26787574",
+      "source_url": "https://movie.douban.com/subject/26787574/",
+      "status": "active",
+      "title": "奇迹男孩",
+      "updated_at": "2026-12-08T11:51:37.965882+00:00"
     },
     {
       "countries": [
