@@ -10,23 +10,6 @@ X-WR-RELCALID:mainland-movie-calendar.ichigokk.github.io
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:douban-36171702@mainland-movie-calendar.ichigokk.github.io
-DTSTAMP:20261208T115137Z
-LAST-MODIFIED:20261208T115137Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:🎬《清气满乾坤》上映
-LOCATION:中国大陆院线
-DESCRIPTION:中国大陆院线上映日期：2026-11-08\n制片国家/地
- 区：中国大陆\n类型：剧情 / 悬疑\n数据来源：豆瓣电影
- “即将上映”页面\n档期易变，请以片方或购票平台最新
- 公告为准。
-URL:https://movie.douban.com/subject/36171702/
-CATEGORIES:电影,中国大陆院线
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:douban-36154923@mainland-movie-calendar.ichigokk.github.io
 DTSTAMP:20261208T115137Z
 LAST-MODIFIED:20261208T115137Z
