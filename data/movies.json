@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:51:37.965882+00:00",
+  "generated_at": "2026-12-10T15:21:54.200799+00:00",
   "movies": [
     {
       "countries": [
@@ -3862,22 +3862,38 @@
     },
     {
       "countries": [
-        "西班牙",
-        "意大利"
+        "新加坡",
+        "西班牙"
       ],
       "first_seen_at": "2026-12-08",
       "genres": [
         "动画"
       ],
-      "history": [],
-      "last_seen_at": "2026-12-08",
+      "history": [
+        {
+          "at": "2026-12-10T15:21:54.200799+00:00",
+          "changes": {
+            "countries": {
+              "from": [
+                "西班牙",
+                "意大利"
+              ],
+              "to": [
+                "新加坡",
+                "西班牙"
+              ]
+            }
+          }
+        }
+      ],
+      "last_seen_at": "2026-12-10",
       "missing_runs": 0,
       "release_date": "2026-12-12",
       "source_id": "36575404",
       "source_url": "https://movie.douban.com/subject/36575404/",
       "status": "active",
       "title": "沧海琴声",
-      "updated_at": "2026-12-08T11:51:37.965882+00:00"
+      "updated_at": "2026-12-10T15:21:54.200799+00:00"
     },
     {
       "countries": [
@@ -3978,6 +3994,25 @@
     },
     {
       "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-10",
+      "genres": [
+        "剧情",
+        "历史"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-10",
+      "missing_runs": 0,
+      "release_date": "2026-12-26",
+      "source_id": "36405676",
+      "source_url": "https://movie.douban.com/subject/36405676/",
+      "status": "active",
+      "title": "恰同学少年",
+      "updated_at": "2026-12-10T15:21:54.200799+00:00"
+    },
+    {
+      "countries": [
         "中国大陆",
         "中国台湾"
       ],
@@ -4016,6 +4051,25 @@
       "status": "active",
       "title": "愤怒的小鸟3",
       "updated_at": "2026-11-30T09:51:05.476951+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-10",
+      "genres": [
+        "喜剧",
+        "犯罪"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-10",
+      "missing_runs": 0,
+      "release_date": "2026-12-31",
+      "source_id": "36311677",
+      "source_url": "https://movie.douban.com/subject/36311677/",
+      "status": "active",
+      "title": "无名之辈：意义非凡",
+      "updated_at": "2026-12-10T15:21:54.200799+00:00"
     },
     {
       "countries": [
