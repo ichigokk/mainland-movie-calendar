@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:21:54.200799+00:00",
+  "generated_at": "2026-12-11T16:23:18.179158+00:00",
   "movies": [
     {
       "countries": [
@@ -3792,7 +3792,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-05",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-11",
       "source_id": "35524329",
       "source_url": "https://movie.douban.com/subject/35524329/",
@@ -3834,7 +3834,7 @@
         }
       ],
       "last_seen_at": "2026-11-09",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-12",
       "source_id": "37452950",
       "source_url": "https://movie.douban.com/subject/37452950/",
@@ -3852,7 +3852,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-01",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-12",
       "source_id": "39027305",
       "source_url": "https://movie.douban.com/subject/39027305/",
@@ -3887,7 +3887,7 @@
         }
       ],
       "last_seen_at": "2026-12-10",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-12",
       "source_id": "36575404",
       "source_url": "https://movie.douban.com/subject/36575404/",
@@ -3907,7 +3907,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-25",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-12",
       "source_id": "38905091",
       "source_url": "https://movie.douban.com/subject/38905091/",
@@ -3926,7 +3926,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-07",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-12",
       "source_id": "39049133",
       "source_url": "https://movie.douban.com/subject/39049133/",
