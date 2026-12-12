@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:23:18.179158+00:00",
+  "generated_at": "2026-12-12T15:35:19.326402+00:00",
   "movies": [
     {
       "countries": [
@@ -3790,15 +3790,25 @@
         "传记",
         "历史"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-12T15:35:19.326402+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-05",
       "missing_runs": 1,
       "release_date": "2026-12-11",
       "source_id": "35524329",
       "source_url": "https://movie.douban.com/subject/35524329/",
-      "status": "active",
+      "status": "released",
       "title": "戴高乐之战：淬炼时代",
-      "updated_at": "2026-12-05T09:01:41.963535+00:00"
+      "updated_at": "2026-12-12T15:35:19.326402+00:00"
     },
     {
       "countries": [
@@ -3834,7 +3844,7 @@
         }
       ],
       "last_seen_at": "2026-11-09",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "release_date": "2026-12-12",
       "source_id": "37452950",
       "source_url": "https://movie.douban.com/subject/37452950/",
@@ -3852,7 +3862,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-01",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "release_date": "2026-12-12",
       "source_id": "39027305",
       "source_url": "https://movie.douban.com/subject/39027305/",
@@ -3887,7 +3897,7 @@
         }
       ],
       "last_seen_at": "2026-12-10",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "release_date": "2026-12-12",
       "source_id": "36575404",
       "source_url": "https://movie.douban.com/subject/36575404/",
@@ -3907,7 +3917,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-11-25",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "release_date": "2026-12-12",
       "source_id": "38905091",
       "source_url": "https://movie.douban.com/subject/38905091/",
@@ -3926,7 +3936,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-07",
-      "missing_runs": 1,
+      "missing_runs": 2,
       "release_date": "2026-12-12",
       "source_id": "39049133",
       "source_url": "https://movie.douban.com/subject/39049133/",
