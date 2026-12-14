@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:25:59.028234+00:00",
+  "generated_at": "2026-12-14T15:37:49.959001+00:00",
   "movies": [
     {
       "countries": [
@@ -4131,6 +4131,26 @@
     },
     {
       "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-14",
+      "genres": [
+        "剧情",
+        "动作",
+        "动画"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-14",
+      "missing_runs": 0,
+      "release_date": "2026-12-31",
+      "source_id": "37215145",
+      "source_url": "https://movie.douban.com/subject/37215145/",
+      "status": "active",
+      "title": "林冲：风雪山神庙",
+      "updated_at": "2026-12-14T15:37:49.959001+00:00"
+    },
+    {
+      "countries": [
         "美国"
       ],
       "first_seen_at": "2026-10-21",
@@ -4352,19 +4372,37 @@
       ],
       "first_seen_at": "2026-12-07",
       "genres": [
+        "剧情",
         "喜剧",
-        "科幻",
         "动画"
       ],
-      "history": [],
-      "last_seen_at": "2026-12-07",
+      "history": [
+        {
+          "at": "2026-12-14T15:37:49.959001+00:00",
+          "changes": {
+            "genres": {
+              "from": [
+                "喜剧",
+                "科幻",
+                "动画"
+              ],
+              "to": [
+                "剧情",
+                "喜剧",
+                "动画"
+              ]
+            }
+          }
+        }
+      ],
+      "last_seen_at": "2026-12-14",
       "missing_runs": 0,
       "release_date": "2027-02-06",
       "source_id": "38923466",
       "source_url": "https://movie.douban.com/subject/38923466/",
       "status": "active",
       "title": "熊出没·我们",
-      "updated_at": "2026-12-07T09:49:17.928445+00:00"
+      "updated_at": "2026-12-14T15:37:49.959001+00:00"
     },
     {
       "countries": [
