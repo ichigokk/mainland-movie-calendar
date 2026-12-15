@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:37:49.959001+00:00",
+  "generated_at": "2026-12-15T20:18:40.569273+00:00",
   "movies": [
     {
       "countries": [
@@ -4004,7 +4004,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-10-12",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-16",
       "source_id": "36011202",
       "source_url": "https://movie.douban.com/subject/36011202/",
@@ -4264,6 +4264,45 @@
       "status": "active",
       "title": "骗我一辈子",
       "updated_at": "2026-12-04T01:59:08.968792+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-15",
+      "genres": [
+        "动作",
+        "科幻",
+        "动画"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-15",
+      "missing_runs": 0,
+      "release_date": "2027-01-08",
+      "source_id": "35059582",
+      "source_url": "https://movie.douban.com/subject/35059582/",
+      "status": "active",
+      "title": "匿名玩家",
+      "updated_at": "2026-12-15T20:18:40.569273+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆",
+        "中国香港"
+      ],
+      "first_seen_at": "2026-12-15",
+      "genres": [
+        "剧情"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-15",
+      "missing_runs": 0,
+      "release_date": "2027-01-08",
+      "source_id": "35556002",
+      "source_url": "https://movie.douban.com/subject/35556002/",
+      "status": "active",
+      "title": "明天，会更好",
+      "updated_at": "2026-12-15T20:18:40.569273+00:00"
     },
     {
       "countries": [
