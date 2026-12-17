@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:22:36.136564+00:00",
+  "generated_at": "2026-12-17T07:17:21.841907+00:00",
   "movies": [
     {
       "countries": [
@@ -4002,15 +4002,25 @@
         "科幻",
         "冒险"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-17T07:17:21.841907+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-10-12",
       "missing_runs": 2,
       "release_date": "2026-12-16",
       "source_id": "36011202",
       "source_url": "https://movie.douban.com/subject/36011202/",
-      "status": "active",
+      "status": "released",
       "title": "复仇者联盟5",
-      "updated_at": "2026-10-12T07:20:41.226171+00:00"
+      "updated_at": "2026-12-17T07:17:21.841907+00:00"
     },
     {
       "countries": [
@@ -4384,6 +4394,24 @@
       "status": "active",
       "title": "我们的太空",
       "updated_at": "2026-11-30T09:51:05.476951+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-17",
+      "genres": [
+        "喜剧"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-17",
+      "missing_runs": 0,
+      "release_date": "2027-02-06",
+      "source_id": "37155802",
+      "source_url": "https://movie.douban.com/subject/37155802/",
+      "status": "active",
+      "title": "人逢喜事",
+      "updated_at": "2026-12-17T07:17:21.841907+00:00"
     },
     {
       "countries": [
