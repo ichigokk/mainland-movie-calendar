@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:33:54.705557+00:00",
+  "generated_at": "2026-12-19T06:10:45.752261+00:00",
   "movies": [
     {
       "countries": [
@@ -4032,15 +4032,25 @@
         "惊悚",
         "恐怖"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-19T06:10:45.752261+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-04",
       "missing_runs": 1,
       "release_date": "2026-12-18",
       "source_id": "37930778",
       "source_url": "https://movie.douban.com/subject/37930778/",
-      "status": "active",
+      "status": "released",
       "title": "倒“忌”时",
-      "updated_at": "2026-12-04T01:59:08.968792+00:00"
+      "updated_at": "2026-12-19T06:10:45.752261+00:00"
     },
     {
       "countries": [
@@ -4050,15 +4060,25 @@
       "genres": [
         "剧情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-19T06:10:45.752261+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-17",
       "missing_runs": 1,
       "release_date": "2026-12-18",
       "source_id": "37365832",
       "source_url": "https://movie.douban.com/subject/37365832/",
-      "status": "active",
+      "status": "released",
       "title": "师生",
-      "updated_at": "2026-11-17T09:12:05.542174+00:00"
+      "updated_at": "2026-12-19T06:10:45.752261+00:00"
     },
     {
       "countries": [
@@ -4523,15 +4543,25 @@
         "冒险",
         "灾难"
       ],
-      "history": [],
-      "last_seen_at": "2026-07-28",
+      "history": [
+        {
+          "at": "2026-12-19T06:10:45.752261+00:00",
+          "changes": {
+            "title": {
+              "from": "流浪地球3(上)",
+              "to": "流浪地球3"
+            }
+          }
+        }
+      ],
+      "last_seen_at": "2026-12-19",
       "missing_runs": 0,
       "release_date": "2027-02-06",
       "source_id": "36212391",
       "source_url": "https://movie.douban.com/subject/36212391/",
       "status": "active",
-      "title": "流浪地球3(上)",
-      "updated_at": "2026-07-28T12:40:34.898177+00:00"
+      "title": "流浪地球3",
+      "updated_at": "2026-12-19T06:10:45.752261+00:00"
     },
     {
       "countries": [
