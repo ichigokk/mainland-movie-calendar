@@ -10,23 +10,6 @@ X-WR-RELCALID:mainland-movie-calendar.ichigokk.github.io
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:douban-35211934@mainland-movie-calendar.ichigokk.github.io
-DTSTAMP:20261219T061045Z
-LAST-MODIFIED:20261219T061045Z
-DTSTART;VALUE=DATE:20261119
-DTEND;VALUE=DATE:20261120
-SUMMARY:🎬《深度安静 深度安靜》上映
-LOCATION:中国大陆院线
-DESCRIPTION:中国大陆院线上映日期：2026-11-19\n制片国家/地
- 区：中国台湾 / 意大利\n类型：剧情\n数据来源：豆瓣电
- 影“即将上映”页面\n档期易变，请以片方或购票平台最
- 新公告为准。
-URL:https://movie.douban.com/subject/35211934/
-CATEGORIES:电影,中国大陆院线
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:douban-39031675@mainland-movie-calendar.ichigokk.github.io
 DTSTAMP:20261219T061045Z
 LAST-MODIFIED:20261219T061045Z
