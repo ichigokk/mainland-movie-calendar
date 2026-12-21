@@ -10,57 +10,6 @@ X-WR-RELCALID:mainland-movie-calendar.ichigokk.github.io
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:douban-39031675@mainland-movie-calendar.ichigokk.github.io
-DTSTAMP:20261219T061045Z
-LAST-MODIFIED:20261219T061045Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🎬《金哲》上映
-LOCATION:中国大陆院线
-DESCRIPTION:中国大陆院线上映日期：2026-11-20\n制片国家/地
- 区：中国大陆\n类型：剧情 / 喜剧 / 家庭\n数据来源：豆
- 瓣电影“即将上映”页面\n档期易变，请以片方或购票平
- 台最新公告为准。
-URL:https://movie.douban.com/subject/39031675/
-CATEGORIES:电影,中国大陆院线
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:douban-35622269@mainland-movie-calendar.ichigokk.github.io
-DTSTAMP:20261219T061045Z
-LAST-MODIFIED:20261219T061045Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🎬《霹雳英雄：素还真 素還真》上映
-LOCATION:中国大陆院线
-DESCRIPTION:中国大陆院线上映日期：2026-11-20\n制片国家/地
- 区：中国台湾\n类型：剧情 / 武侠 / 古装\n数据来源：豆
- 瓣电影“即将上映”页面\n档期易变，请以片方或购票平
- 台最新公告为准。
-URL:https://movie.douban.com/subject/35622269/
-CATEGORIES:电影,中国大陆院线
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:douban-36915988@mainland-movie-calendar.ichigokk.github.io
-DTSTAMP:20261219T061045Z
-LAST-MODIFIED:20261219T061045Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🎬《饥饿游戏：收获日出》上映
-LOCATION:中国大陆院线
-DESCRIPTION:中国大陆院线上映日期：2026-11-20\n制片国家/地
- 区：美国\n类型：动作 / 科幻 / 冒险\n数据来源：豆瓣电
- 影“即将上映”页面\n档期易变，请以片方或购票平台最
- 新公告为准。
-URL:https://movie.douban.com/subject/36915988/
-CATEGORIES:电影,中国大陆院线
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:douban-35068655@mainland-movie-calendar.ichigokk.github.io
 DTSTAMP:20261219T061045Z
 LAST-MODIFIED:20261219T061045Z
