@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:39:35.622074+00:00",
+  "generated_at": "2026-12-26T07:15:44.983829+00:00",
   "movies": [
     {
       "countries": [
@@ -4090,15 +4090,25 @@
         "传记",
         "历史"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-26T07:15:44.983829+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-22",
       "missing_runs": 1,
       "release_date": "2026-12-25",
       "source_id": "36801835",
       "source_url": "https://movie.douban.com/subject/36801835/",
-      "status": "active",
+      "status": "released",
       "title": "戴高乐之战：我写下你的名字",
-      "updated_at": "2026-12-22T07:31:39.702442+00:00"
+      "updated_at": "2026-12-26T07:15:44.983829+00:00"
     },
     {
       "countries": [
@@ -4111,7 +4121,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-10",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2026-12-26",
       "source_id": "36405676",
       "source_url": "https://movie.douban.com/subject/36405676/",
