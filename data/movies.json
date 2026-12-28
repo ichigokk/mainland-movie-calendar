@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:12:35.692208+00:00",
+  "generated_at": "2026-12-28T08:05:02.744878+00:00",
   "movies": [
     {
       "countries": [
@@ -4456,6 +4456,26 @@
     },
     {
       "countries": [
+        "英国"
+      ],
+      "first_seen_at": "2026-12-28",
+      "genres": [
+        "动作",
+        "犯罪",
+        "惊悚"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-28",
+      "missing_runs": 0,
+      "release_date": "2027-01-15",
+      "source_id": "37113722",
+      "source_url": "https://movie.douban.com/subject/37113722/",
+      "status": "active",
+      "title": "养蜂人2",
+      "updated_at": "2026-12-28T08:05:02.744878+00:00"
+    },
+    {
+      "countries": [
         "中国大陆"
       ],
       "first_seen_at": "2026-12-08",
@@ -4493,6 +4513,26 @@
       "status": "active",
       "title": "暮光之城3：月食",
       "updated_at": "2026-12-18T06:33:54.705557+00:00"
+    },
+    {
+      "countries": [
+        "中国台湾"
+      ],
+      "first_seen_at": "2026-12-28",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "悬疑"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-28",
+      "missing_runs": 0,
+      "release_date": "2027-01-15",
+      "source_id": "37354971",
+      "source_url": "https://movie.douban.com/subject/37354971/",
+      "status": "active",
+      "title": "消失的金凤娜 消失的金鳳娜",
+      "updated_at": "2026-12-28T08:05:02.744878+00:00"
     },
     {
       "countries": [
@@ -4599,8 +4639,8 @@
       ],
       "first_seen_at": "2026-07-28",
       "genres": [
+        "战争",
         "科幻",
-        "冒险",
         "灾难"
       ],
       "history": [
@@ -4612,16 +4652,33 @@
               "to": "流浪地球3"
             }
           }
+        },
+        {
+          "at": "2026-12-28T08:05:02.744878+00:00",
+          "changes": {
+            "genres": {
+              "from": [
+                "科幻",
+                "冒险",
+                "灾难"
+              ],
+              "to": [
+                "战争",
+                "科幻",
+                "灾难"
+              ]
+            }
+          }
         }
       ],
-      "last_seen_at": "2026-12-19",
+      "last_seen_at": "2026-12-28",
       "missing_runs": 0,
       "release_date": "2027-02-06",
       "source_id": "36212391",
       "source_url": "https://movie.douban.com/subject/36212391/",
       "status": "active",
       "title": "流浪地球3",
-      "updated_at": "2026-12-19T06:10:45.752261+00:00"
+      "updated_at": "2026-12-28T08:05:02.744878+00:00"
     },
     {
       "countries": [
