@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:05:02.744878+00:00",
+  "generated_at": "2026-12-29T08:19:28.770869+00:00",
   "movies": [
     {
       "countries": [
@@ -4359,6 +4359,24 @@
       "countries": [
         "中国大陆"
       ],
+      "first_seen_at": "2026-12-29",
+      "genres": [
+        "纪录片"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-29",
+      "missing_runs": 0,
+      "release_date": "2027-01-06",
+      "source_id": "36099895",
+      "source_url": "https://movie.douban.com/subject/36099895/",
+      "status": "active",
+      "title": "喜剧犟人",
+      "updated_at": "2026-12-29T08:19:28.770869+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
       "first_seen_at": "2026-12-15",
       "genres": [
         "动作",
@@ -4493,6 +4511,26 @@
       "status": "active",
       "title": "少年歌行",
       "updated_at": "2026-12-08T11:51:37.965882+00:00"
+    },
+    {
+      "countries": [
+        "英国",
+        "西班牙"
+      ],
+      "first_seen_at": "2026-12-29",
+      "genres": [
+        "剧情",
+        "运动"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-29",
+      "missing_runs": 0,
+      "release_date": "2027-01-15",
+      "source_id": "37045402",
+      "source_url": "https://movie.douban.com/subject/37045402/",
+      "status": "active",
+      "title": "摩托GP大电影：极速传承 Ídolos",
+      "updated_at": "2026-12-29T08:19:28.770869+00:00"
     },
     {
       "countries": [
@@ -4736,6 +4774,27 @@
       "status": "active",
       "title": "河的女儿",
       "updated_at": "2026-10-13T07:41:51.883187+00:00"
+    },
+    {
+      "countries": [
+        "中国香港",
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-29",
+      "genres": [
+        "剧情",
+        "动作",
+        "犯罪"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-29",
+      "missing_runs": 0,
+      "release_date": "2027-04-03",
+      "source_id": "36857925",
+      "source_url": "https://movie.douban.com/subject/36857925/",
+      "status": "active",
+      "title": "寒战1995：终章 寒戰1995：終章",
+      "updated_at": "2026-12-29T08:19:28.770869+00:00"
     },
     {
       "countries": [
