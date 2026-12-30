@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:19:28.770869+00:00",
+  "generated_at": "2026-12-30T07:54:06.867595+00:00",
   "movies": [
     {
       "countries": [
@@ -4395,6 +4395,25 @@
     },
     {
       "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2026-12-30",
+      "genres": [
+        "动画",
+        "运动"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-30",
+      "missing_runs": 0,
+      "release_date": "2027-01-08",
+      "source_id": "39055459",
+      "source_url": "https://movie.douban.com/subject/39055459/",
+      "status": "active",
+      "title": "听 风在耳后",
+      "updated_at": "2026-12-30T07:54:06.867595+00:00"
+    },
+    {
+      "countries": [
         "中国大陆",
         "中国香港"
       ],
@@ -4431,6 +4450,27 @@
       "status": "active",
       "title": "勇敢者游戏3：失控世界",
       "updated_at": "2026-12-05T09:01:41.963535+00:00"
+    },
+    {
+      "countries": [
+        "德国",
+        "西班牙"
+      ],
+      "first_seen_at": "2026-12-30",
+      "genres": [
+        "儿童",
+        "动画",
+        "冒险"
+      ],
+      "history": [],
+      "last_seen_at": "2026-12-30",
+      "missing_runs": 0,
+      "release_date": "2027-01-09",
+      "source_id": "37515972",
+      "source_url": "https://movie.douban.com/subject/37515972/",
+      "status": "active",
+      "title": "魔法珊瑚",
+      "updated_at": "2026-12-30T07:54:06.867595+00:00"
     },
     {
       "countries": [
