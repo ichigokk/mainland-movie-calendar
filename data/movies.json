@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:57:06.577380+00:00",
+  "generated_at": "2027-01-01T08:16:40.020428+00:00",
   "movies": [
     {
       "countries": [
@@ -4149,15 +4149,25 @@
         "纪录片",
         "音乐"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-04",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "39065432",
       "source_url": "https://movie.douban.com/subject/39065432/",
-      "status": "active",
+      "status": "released",
       "title": "五月天5525大电影：昨日重现",
-      "updated_at": "2026-12-04T01:59:08.968792+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4170,15 +4180,25 @@
         "动作",
         "动画"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-30",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "35060143",
       "source_url": "https://movie.douban.com/subject/35060143/",
-      "status": "active",
+      "status": "released",
       "title": "愤怒的小鸟3",
-      "updated_at": "2026-11-30T09:51:05.476951+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4189,15 +4209,25 @@
         "喜剧",
         "犯罪"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-10",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "36311677",
       "source_url": "https://movie.douban.com/subject/36311677/",
-      "status": "active",
+      "status": "released",
       "title": "无名之辈：意义非凡",
-      "updated_at": "2026-12-10T15:21:54.200799+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4209,15 +4239,25 @@
         "动作",
         "动画"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-14",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "37215145",
       "source_url": "https://movie.douban.com/subject/37215145/",
-      "status": "active",
+      "status": "released",
       "title": "林冲：风雪山神庙",
-      "updated_at": "2026-12-14T15:37:49.959001+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4229,15 +4269,25 @@
         "动作",
         "科幻"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-10-21",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "36787273",
       "source_url": "https://movie.douban.com/subject/36787273/",
-      "status": "active",
+      "status": "released",
       "title": "沙丘3",
-      "updated_at": "2026-10-21T06:01:09.938094+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4248,15 +4298,25 @@
         "剧情",
         "爱情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-09-23",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "38443833",
       "source_url": "https://movie.douban.com/subject/38443833/",
-      "status": "active",
+      "status": "released",
       "title": "活久久",
-      "updated_at": "2026-09-23T05:58:28.636001+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4267,15 +4327,25 @@
         "动作",
         "犯罪"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-09-25",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "38412138",
       "source_url": "https://movie.douban.com/subject/38412138/",
-      "status": "active",
+      "status": "released",
       "title": "狼牙行动",
-      "updated_at": "2026-09-25T06:09:28.533943+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4285,15 +4355,25 @@
       "genres": [
         "剧情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-11-26",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "37435646",
       "source_url": "https://movie.douban.com/subject/37435646/",
-      "status": "active",
+      "status": "released",
       "title": "花谢花又开",
-      "updated_at": "2026-11-26T09:30:54.536905+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4304,15 +4384,25 @@
         "剧情",
         "爱情"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-08",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "37234528",
       "source_url": "https://movie.douban.com/subject/37234528/",
-      "status": "active",
+      "status": "released",
       "title": "见春天",
-      "updated_at": "2026-12-08T11:51:37.965882+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4325,15 +4415,25 @@
         "喜剧",
         "家庭"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-01T08:16:40.020428+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-04",
       "missing_runs": 1,
       "release_date": "2026-12-31",
       "source_id": "37469798",
       "source_url": "https://movie.douban.com/subject/37469798/",
-      "status": "active",
+      "status": "released",
       "title": "骗我一辈子",
-      "updated_at": "2026-12-04T01:59:08.968792+00:00"
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4347,7 +4447,7 @@
       ],
       "history": [],
       "last_seen_at": "2026-12-25",
-      "missing_runs": 0,
+      "missing_runs": 1,
       "release_date": "2027-01-01",
       "source_id": "38454421",
       "source_url": "https://movie.douban.com/subject/38454421/",
@@ -4450,6 +4550,24 @@
       "status": "active",
       "title": "勇敢者游戏3：失控世界",
       "updated_at": "2026-12-05T09:01:41.963535+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2027-01-01",
+      "genres": [
+        "真人秀"
+      ],
+      "history": [],
+      "last_seen_at": "2027-01-01",
+      "missing_runs": 0,
+      "release_date": "2027-01-09",
+      "source_id": "39072104",
+      "source_url": "https://movie.douban.com/subject/39072104/",
+      "status": "active",
+      "title": "好友意思的年会呀",
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
@@ -4611,6 +4729,24 @@
       "status": "active",
       "title": "暮光之城3：月食",
       "updated_at": "2026-12-18T06:33:54.705557+00:00"
+    },
+    {
+      "countries": [
+        "中国大陆"
+      ],
+      "first_seen_at": "2027-01-01",
+      "genres": [
+        "剧情"
+      ],
+      "history": [],
+      "last_seen_at": "2027-01-01",
+      "missing_runs": 0,
+      "release_date": "2027-01-15",
+      "source_id": "38079197",
+      "source_url": "https://movie.douban.com/subject/38079197/",
+      "status": "active",
+      "title": "流浪的小孩",
+      "updated_at": "2027-01-01T08:16:40.020428+00:00"
     },
     {
       "countries": [
