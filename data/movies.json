@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:16:40.020428+00:00",
+  "generated_at": "2027-01-02T07:44:11.058520+00:00",
   "movies": [
     {
       "countries": [
@@ -4445,15 +4445,25 @@
         "奇幻",
         "冒险"
       ],
-      "history": [],
+      "history": [
+        {
+          "at": "2027-01-02T07:44:11.058520+00:00",
+          "changes": {
+            "status": {
+              "from": "active",
+              "to": "released"
+            }
+          }
+        }
+      ],
       "last_seen_at": "2026-12-25",
       "missing_runs": 1,
       "release_date": "2027-01-01",
       "source_id": "38454421",
       "source_url": "https://movie.douban.com/subject/38454421/",
-      "status": "active",
+      "status": "released",
       "title": "奇妙萌可之鲸鱼宝石传说",
-      "updated_at": "2026-12-25T07:39:35.622074+00:00"
+      "updated_at": "2027-01-02T07:44:11.058520+00:00"
     },
     {
       "countries": [
